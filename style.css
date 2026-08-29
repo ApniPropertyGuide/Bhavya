@@ -1,0 +1,629 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff7fa;
+    color: #4a2633;
+    overflow-x: hidden;
+}
+
+/* LOADER */
+
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #fff7fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#loader.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-heart {
+    font-size: 70px;
+    animation: heartbeat 1s infinite;
+}
+
+#loader p {
+    margin-top: 20px;
+    font-family: "Dancing Script", cursive;
+    font-size: 25px;
+}
+
+/* NAVBAR */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: rgba(255, 247, 250, 0.8);
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-family: "Dancing Script", cursive;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4a2633;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e63970;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 120px 8% 60px;
+    background:
+        radial-gradient(circle at 20% 20%, #ffd9e5, transparent 30%),
+        radial-gradient(circle at 80% 80%, #eadcff, transparent 30%);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title {
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(65px, 9vw, 130px);
+    line-height: 0.9;
+    color: #d72d61;
+}
+
+.hero h1 span {
+    display: block;
+    color: #7d4058;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin: 35px 0;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.main-btn {
+    border: none;
+    padding: 16px 30px;
+    border-radius: 50px;
+    background: #e63970;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(230, 57, 112, 0.25);
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px) scale(1.03);
+}
+
+.big-heart {
+    font-size: 230px;
+    animation: heartbeat 1.5s infinite;
+    filter: drop-shadow(0 20px 30px rgba(230, 57, 112, 0.2));
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 120px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.section-heading span {
+    color: #e63970;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 65px;
+    margin: 10px 0;
+    color: #742f4b;
+}
+
+.section-heading p {
+    color: #805d69;
+}
+
+/* REASONS */
+
+.reasons-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.reason-card {
+    background: rgba(255,255,255,0.75);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(100, 30, 60, 0.08);
+    transition: 0.4s;
+}
+
+.reason-card:hover {
+    transform: translateY(-10px);
+}
+
+.reason-card > div {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.reason-card h3 {
+    margin-bottom: 12px;
+}
+
+.reason-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #795a66;
+}
+
+/* LETTER */
+
+.letter-section {
+    padding: 120px 20px;
+    background: #fbeaf0;
+}
+
+.letter {
+    max-width: 800px;
+    margin: auto;
+    background: #fffdfd;
+    padding: 60px;
+    border-radius: 30px;
+    box-shadow: 0 25px 60px rgba(90, 30, 55, 0.1);
+    font-family: "Dancing Script", cursive;
+    font-size: 24px;
+    line-height: 1.8;
+}
+
+.letter p {
+    margin-bottom: 25px;
+}
+
+.letter-intro {
+    font-size: 38px;
+    color: #d72d61;
+}
+
+.signature {
+    text-align: right;
+    font-size: 34px;
+    color: #d72d61;
+}
+
+/* MEMORIES */
+
+.memory-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.memory-card {
+    background: white;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(80, 20, 50, 0.08);
+}
+
+.photo-placeholder {
+    height: 280px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #ffdce7, #eadfff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 70px;
+}
+
+.memory-card h3 {
+    margin: 20px 0 8px;
+}
+
+.memory-card p {
+    color: #795a66;
+}
+
+/* BUCKET LIST */
+
+.bucket-list {
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+.bucket-item {
+    padding: 22px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(70, 20, 50, 0.06);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bucket-item:hover {
+    transform: translateX(8px);
+}
+
+.bucket-item span {
+    margin-right: 15px;
+}
+
+.bucket-item.completed {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
+
+/* COMFORT */
+
+.comfort-section {
+    padding: 120px 20px;
+    background: #eadfff;
+}
+
+.comfort-box {
+    max-width: 750px;
+    margin: auto;
+    background: rgba(255,255,255,0.8);
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.comfort-box p {
+    font-family: "Dancing Script", cursive;
+    font-size: 25px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* 100 THINGS */
+
+.things-list {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.thing {
+    background: white;
+    padding: 18px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(70, 20, 50, 0.05);
+    transition: 0.3s;
+}
+
+.thing:hover {
+    transform: scale(1.02);
+}
+
+/* FINAL */
+
+.final-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+        radial-gradient(circle at 30% 30%, #54223d, transparent 35%),
+        #180c14;
+    color: white;
+}
+
+.final-content {
+    max-width: 800px;
+}
+
+.final-content h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: clamp(80px, 12vw, 160px);
+    color: #ff8fb1;
+    margin: 20px 0;
+}
+
+.final-content > p {
+    font-size: 20px;
+}
+
+#final-message {
+    display: none;
+    margin-top: 50px;
+    animation: fadeUp 1s forwards;
+}
+
+#final-message h3 {
+    font-family: "Dancing Script", cursive;
+    font-size: 45px;
+    color: #ff9fba;
+    margin-bottom: 15px;
+}
+
+#final-message p {
+    line-height: 1.8;
+}
+
+/* POPUP */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 5, 15, 0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+    padding: 20px;
+}
+
+.popup.show {
+    display: flex;
+}
+
+.popup-content {
+    background: white;
+    max-width: 450px;
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+    animation: popup 0.5s ease;
+}
+
+.hug-emoji {
+    font-size: 90px;
+    margin-bottom: 20px;
+}
+
+.popup-content h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 40px;
+    color: #d72d61;
+}
+
+.popup-content p {
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.popup-content button {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #e63970;
+    color: white;
+    cursor: pointer;
+}
+
+/* MUSIC */
+
+.music-btn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 2000;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    z-index: 5;
+    animation: floatHeart linear forwards;
+}
+
+/* ANIMATIONS */
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes floatHeart {
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    .reasons-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .big-heart {
+        font-size: 150px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 5%;
+        right: 5%;
+        background: white;
+        padding: 20px;
+        border-radius: 20px;
+        flex-direction: column;
+        text-align: center;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 120px 25px 60px;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 90px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 48px;
+    }
+
+    .reasons-grid,
+    .memory-grid,
+    .things-list {
+        grid-template-columns: 1fr;
+    }
+
+    .letter {
+        padding: 30px;
+        font-size: 21px;
+    }
+
+    .comfort-box {
+        padding: 30px 20px;
+    }
+
+    .final-content h2 {
+        font-size: 80px;
+    }
+}
